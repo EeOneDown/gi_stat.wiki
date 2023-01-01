@@ -15,7 +15,9 @@
   docker exec -it gi-stat-app /bin/sh
   python manage.py createsuperuser
   ```
-* stop  
+* navigate to `127.0.0.1:8000/tg_bot/enable`
+* optional, navigate to `127.0.0.1:8000/admin`
+* optional, stop  
   ```bash
   docker-compose down
   ```
