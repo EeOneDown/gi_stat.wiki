@@ -23,11 +23,10 @@
   python manage.py populate_data
   python manage.py createsuperuser
   ```
-* setup static files
+* [setup static files](https://help.pythonanywhere.com/pages/DjangoStaticFiles#set-up-a-static-files-mapping)
   ```bash
   python manage.py collectstatic
   ```
-  * [PA page](https://help.pythonanywhere.com/pages/DjangoStaticFiles#set-up-a-static-files-mapping)
   * Go to the **Web** tab on the PythonAnywhere dashboard
   * Go to the **Static Files** section
   * Enter the same URL as `STATIC_URL` in the **url** section
