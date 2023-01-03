@@ -21,3 +21,15 @@
   ```bash
   docker-compose down
   ```
+
+# tests & coverage
+* to run Django tests
+  ```bash
+  python manage.py test
+  ```
+* to run code coverage
+  ```bash
+  [coverage erase]
+  coverage run manage.py test
+  coverage [report|html]
+  ```
