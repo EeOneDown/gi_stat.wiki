@@ -60,3 +60,24 @@
   ```bash
   workon <env-name> && python /home/<myname>/gi_stat/manage.py send_daily
   ```
+
+# Deploy (Pull) script
+Create `pull_gistat.sh` in you PA user folder:
+```bash
+source virtualenvwrapper.sh
+cd gi_stat/
+git pull
+workon venv
+pip install -r requirements.txt
+python manage.py migrate
+# python manage.py collectstatic
+```
+Add mode:
+```bash
+chmod +x pull_gistat.sh
+```
+Now you can simply run 
+```bash
+./pull_gistat.sh
+```
+and restart the Web app
